@@ -13,8 +13,6 @@ Digital Health Engineering student at **UM6SS, Casablanca**. I work on medical i
 <a href="https://github.com/zouakil/centre-vaccination"><img src="assets/vaccination.svg" width="410" alt="Vaccination Centre: manages patients, staff, vaccine stock and statistics. Django, Bootstrap."></a>
 </p>
 
-Outside healthcare: [CryptoPulse](https://github.com/zouakil/cryptopulse-bigdata), a big data platform that studies how economic releases and news move crypto prices.
-
 ## Tools
 
 | | |
